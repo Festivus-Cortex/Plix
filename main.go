@@ -1,5 +1,6 @@
 package main
 
+/*
 import (
 	"fmt"
 	"Plix/internal/greetings"
@@ -7,4 +8,5 @@ import (
 
 func main() {
 	fmt.Println(greetings.Hello("Preston"))
-}
+}*/
+// See examples.go for now.
